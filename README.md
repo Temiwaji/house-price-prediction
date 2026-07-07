@@ -4,16 +4,16 @@ Estimating residential sale prices from 80 property features using the [Kaggle H
 
 ## The problem
 
-A real estate company needs to price listings on evidence rather than gut feeling. Overpricing means unsold inventory and holding costs; underpricing means lost revenue — a systematic $10K underestimate across 50 sales is half a million dollars gone.
+A real estate company needs to price listings on evidence rather than gut feeling. Overpricing means unsold inventory and holding costs; underpricing means lost revenue. A systematic $10K underestimate across 50 sales is half a million dollars gone.
 
 ## Approach
 
-1. **Business problem framing** — stakeholders, target variable, cost of prediction errors
-2. **Data preparation** — median/mode imputation across 19 columns with missing values, one-hot encoding (~229 features), type corrections, leak-free scaling
-3. **EDA** — price distribution, univariate and bivariate analysis, correlation heatmap
-4. **Modelling** — OLS Linear Regression (top-50 features via F-test), Ridge, and Lasso, tuned with GridSearchCV over alpha ∈ {0.01, 0.1, 1, 10, 100}
-5. **Diagnostics** — predicted vs actual, residual plots, Q-Q plot, learning curves
-6. **Evaluation & recommendations** — metrics interpreted in business terms, ranked value drivers for agents
+1. **Business problem framing**: stakeholders, target variable, cost of prediction errors
+2. **Data preparation**: median/mode imputation across 19 columns with missing values, one-hot encoding (~229 features), type corrections, leak-free scaling
+3. **EDA**: price distribution, univariate and bivariate analysis, correlation heatmap
+4. **Modelling**: OLS Linear Regression (top-50 features via F-test), Ridge, and Lasso, tuned with GridSearchCV over alpha ∈ {0.01, 0.1, 1, 10, 100}
+5. **Diagnostics**: predicted vs actual, residual plots, Q-Q plot, learning curves
+6. **Evaluation & recommendations**: metrics interpreted in business terms, ranked value drivers for agents
 
 ## Results
 
@@ -27,8 +27,8 @@ Ridge Regression is the recommended model. The strongest value drivers: overall 
 
 ## Files
 
-- `house_price_prediction.ipynb` — full notebook with code, outputs and commentary
-- `project_report.pdf` — written report summarising the analysis and findings
+- `house_price_prediction.ipynb`: full notebook with code, outputs and commentary
+- `project_report.pdf`: written report summarising the analysis and findings
 
 ## Tools
 
